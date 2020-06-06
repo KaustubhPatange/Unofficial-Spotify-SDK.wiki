@@ -1,4 +1,4 @@
->_In order to work with this API you must need some general understanding on how official [Spotify-Web-Api](https://developer.spotify.com/documentation/web-api/) works or at least you've used it one time._
+> _In order to work with this API you must need some general understanding on how official [Spotify-Web-Api](https://developer.spotify.com/documentation/web-api/) works or at least you've used it one time._
 
 ## Registering Application
 
@@ -25,6 +25,8 @@ allprojects {
 
 In your app/module build.gradle file add the following dependency.
 
+![maven-badge](https://maven-badges.herokuapp.com/maven-central/io.github.kaustubhpatange/spotifyapi/badge.png)
+
 ```gradle
 dependencies {
     ...
@@ -34,7 +36,7 @@ dependencies {
 
 ## Creating a client
 
-With this client, we can make then make a call to official API _(like TracksApi, AlbumsApi, etc)._ 
+With this client, we can make then make a call to official API _(like TracksApi, AlbumsApi, etc)._
 
 Below is a Kotlin excerpt _(can be converted into Java)_.
 
@@ -54,6 +56,7 @@ val client: SpotifyClient = SpotifyClient.Builder(this)
         })
         .build()
 ```
+
 - **Builder** - You must pass an _activity_ as the constructor parameter.
 - **SetScopes** - An authorization scope that will permit certain access. A list of scope and their description can be [found here](https://developer.spotify.com/documentation/general/guides/scopes/).
 - **SetResultCallback** - This will be invoked whenever the Auth Flow completes (either _success_ or _error_).
@@ -63,6 +66,7 @@ val client: SpotifyClient = SpotifyClient.Builder(this)
 The library does provide some certain routes to make official calls using OkHttp client however, you can extend it to create other API.
 
 The list of built-in API which the library provides. A complete list of other API Spotify provides can be [found here](https://developer.spotify.com/documentation/web-api/reference-beta/).
+
 - TracksApi
 - AlbumsApi
 - EpisodeApi
