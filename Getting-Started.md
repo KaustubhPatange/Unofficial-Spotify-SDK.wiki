@@ -25,12 +25,10 @@ allprojects {
 
 In your app/module build.gradle file add the following dependency.
 
-![maven-badge](https://maven-badges.herokuapp.com/maven-central/io.github.kaustubhpatange/spotifyapi/badge.png)
-
 ```gradle
 dependencies {
     ...
-    implementation 'io.github.kaustubhpatange:spotifyapi:$version'
+    implementation 'io.github.kaustubhpatange:spotifyapi:0.12'
 }
 ```
 
