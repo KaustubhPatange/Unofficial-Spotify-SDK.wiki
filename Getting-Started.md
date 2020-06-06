@@ -25,10 +25,12 @@ allprojects {
 
 In your app/module build.gradle file add the following dependency.
 
+![Maven Central](https://img.shields.io/maven-central/v/io.github.kaustubhpatange/spotifyapi)
+
 ```gradle
 dependencies {
     ...
-    implementation 'io.github.kaustubhpatange:spotifyapi:0.12'
+    implementation 'io.github.kaustubhpatange:spotifyapi:$version'
 }
 ```
 
