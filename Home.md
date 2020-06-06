@@ -1,1 +1,15 @@
-Welcome to the Unofficial-Spotify-SDK wiki!
+Browse from the following topics,
+
+- [Understanding](https://github.com/KaustubhPatange/Unofficial-Spotify-SDK/wiki/Understanding)
+  - [WorkFlow](https://github.com/KaustubhPatange/Unofficial-Spotify-SDK/wiki/Understanding#workflow)
+  - [Anatomy of Refresh Token](https://github.com/KaustubhPatange/Unofficial-Spotify-SDK/wiki/Understanding#anatomy-of-refresh-token)
+  - [Library workflow](https://github.com/KaustubhPatange/Unofficial-Spotify-SDK/wiki/Understanding#library-workflow)
+- [Getting Started](https://github.com/KaustubhPatange/Unofficial-Spotify-SDK/wiki/Getting-Started)
+  - [Registering Application](https://github.com/KaustubhPatange/Unofficial-Spotify-SDK/wiki/Getting-Started#registering-application)
+  - [Adding Dependency](https://github.com/KaustubhPatange/Unofficial-Spotify-SDK/wiki/Getting-Started#adding-dependency)
+  - [Creating Spotify client](https://github.com/KaustubhPatange/Unofficial-Spotify-SDK/wiki/Getting-Started#creating-a-client)
+  - [Making API calls](https://github.com/KaustubhPatange/Unofficial-Spotify-SDK/wiki/Getting-Started#making-an-api-call)
+- [More about library](https://github.com/KaustubhPatange/Unofficial-Spotify-SDK/wiki/Extending-Library)
+  - [Limitations](https://github.com/KaustubhPatange/Unofficial-Spotify-SDK/wiki/Extending-Library#limitation)
+  - [Understanding](https://github.com/KaustubhPatange/Unofficial-Spotify-SDK/wiki/Extending-Library#understanding)
+  - [Extending Library](https://github.com/KaustubhPatange/Unofficial-Spotify-SDK/wiki/Extending-Library#extending-library)
